@@ -5,7 +5,7 @@
 local logger = require("src.logger")
 local M = {}
 
-local spotifyBundleID = "com.spotify.client"
+local spotifyBundleID = "rocks.spotifast.Spotifast"
 
 --- Check if an app is running
 --- @param bundleID string The bundle identifier
@@ -158,7 +158,7 @@ function M.executeAppleScript(script)
   return ok
 end
 
---- Toggle Spotify playback without affecting other media apps
+--- Toggle Spotifast playback via the media key
 function M.toggleSpotifyPlayPause()
   logger.debug("Toggling Spotify Play/Pause")
 
@@ -168,7 +168,9 @@ function M.toggleSpotifyPlayPause()
     return
   end
 
-  M.executeAppleScript('tell application "Spotify" to playpause')
+  -- Spotifast has no AppleScript playpause; send the system media Play key
+  hs.eventtap.event.newSystemKeyEvent("PLAY", true):post()
+  hs.eventtap.event.newSystemKeyEvent("PLAY", false):post()
 end
 
 return M

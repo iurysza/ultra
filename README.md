@@ -108,10 +108,10 @@ discover windows in Spaces that have not been visited since that reload.
 
 | Key   | App                 |
 | ----- | ------------------- |
-| `F1`  | Spotify Play/Pause  |
+| `F1`  | Spotifast Play/Pause |
 | `F2`  | Ghostty             |
 | `F3`  | Herdr               |
-| `F4`  | Spotify             |
+| `F4`  | Spotifast           |
 | `F8`  | Slack               |
 | `F9`  | Grok Bot            |
 | `F10` | Obsidian            |

@@ -18,7 +18,7 @@
         {
             "key": "F1",
             "action": "spotifyPlayPause",
-            "name": "Spotify Play/Pause"
+            "name": "Spotifast Play/Pause"
         },
         {
             "key": "F2",
@@ -27,13 +27,13 @@
         },
         {
             "key": "F3",
-            "app": "so.pen.herdr-gpui",
+            "app": "dev.herdr.app",
             "name": "Herdr"
         },
         {
             "key": "F4",
-            "app": "com.spotify.client",
-            "name": "Spotify"
+            "app": "rocks.spotifast.Spotifast",
+            "name": "Spotifast"
         },
         {
             "key": "F8",

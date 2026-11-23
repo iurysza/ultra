@@ -15,10 +15,10 @@
     }
   },
   "launchers": [
-    { "key": "F1", "action": "spotifyPlayPause", "name": "Spotify Play/Pause" },
+    { "key": "F1", "action": "spotifyPlayPause", "name": "Spotifast Play/Pause" },
     { "key": "F2", "app": "com.mitchellh.ghostty", "name": "Ghostty" },
-    { "key": "F3", "app": "so.pen.herdr-gpui", "name": "Herdr" },
-    { "key": "F4", "app": "com.spotify.client", "name": "Spotify" },
+    { "key": "F3", "app": "dev.herdr.app", "name": "Herdr" },
+    { "key": "F4", "app": "rocks.spotifast.Spotifast", "name": "Spotifast" },
     { "key": "F8", "app": "com.tinyspeck.slackmacgap", "name": "Slack" },
     { "key": "F9", "app": "com.anysphere.sand", "name": "Grok Bot" },
     { "key": "F10", "app": "md.obsidian", "name": "Obsidian" },
